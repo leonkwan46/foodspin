@@ -1,6 +1,9 @@
 # 🎡 FoodSpin
 
 **Let fate decide your next meal!**
+## DEMO
+https://github.com/user-attachments/assets/2d700d3f-6a81-47eb-a560-4b0ed40af20e
+
 
 A fun, interactive restaurant selection app built using the BMAD (Build, Measure, Analyse, Deliver) methodology. This project demonstrates modern full-stack development with AI-assisted workflows.
 
@@ -317,9 +320,6 @@ This is a **portfolio project** demonstrating:
 
 Feel free to fork and customise! If you're an employer or recruiter, check out the [BMAD Process Documentation](./docs/BMAD_PROCESS.md) to see the development methodology in action.
 
-## 📄 License
-
-MIT
 
 ## 🙏 Acknowledgments
 
