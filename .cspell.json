@@ -1,0 +1,31 @@
+{
+  "version": "0.2",
+  "language": "en-GB",
+  "words": [
+    "foodspin",
+    "Geolocation",
+    "Glassmorphism",
+    "BMAD",
+    "vitest",
+    "jsdom",
+    "googleapis",
+    "customise",
+    "favourites",
+    "favouriting",
+    "optimised",
+    "optimisations",
+    "analyse",
+    "specialised",
+    "organised",
+    "customisation"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    ".next",
+    "out",
+    "build",
+    "coverage",
+    "*.lock",
+    "package-lock.json"
+  ]
+}
